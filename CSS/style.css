@@ -1,0 +1,7 @@
+html{background-color: black;}
+
+body{background-color: rgb(0, 255, 140);width: 80%;margin: auto;}
+
+h1{color: rgb(255, 191, 127);text-align: center;border-bottom: 2px solid green;box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);}
+
+p{color: rgb(0, 0, 0);}
